@@ -2,7 +2,7 @@
 
 ### Initial Environment Setup 
 
-**1. Install minifoge:**
+**1. Install miniforge:**
 
 `    $brew install miniforge`
 - Need miniforge to use conda 
